@@ -1,59 +1,7 @@
 {
   "source": "ESPN public unofficial scoreboards",
-  "updated_at": "2026-12-07T23:51:46.097539+00:00",
+  "updated_at": "2026-12-11T18:08:07.177015+00:00",
   "upcoming": [
-    {
-      "sport": "NFL",
-      "team_id": "26",
-      "team_name": "Seattle Seahawks",
-      "team_abbr": "SEA",
-      "opponent_id": "6",
-      "opponent_name": "Dallas Cowboys",
-      "opponent_abbr": "DAL",
-      "date": "2026-12-08T01:15Z",
-      "venue": "home",
-      "event_id": "401873108",
-      "source": "ESPN NFL scoreboard (unofficial)"
-    },
-    {
-      "sport": "NFL",
-      "team_id": "6",
-      "team_name": "Dallas Cowboys",
-      "team_abbr": "DAL",
-      "opponent_id": "26",
-      "opponent_name": "Seattle Seahawks",
-      "opponent_abbr": "SEA",
-      "date": "2026-12-08T01:15Z",
-      "venue": "away",
-      "event_id": "401873108",
-      "source": "ESPN NFL scoreboard (unofficial)"
-    },
-    {
-      "sport": "NFL",
-      "team_id": "16",
-      "team_name": "Minnesota Vikings",
-      "team_abbr": "MIN",
-      "opponent_id": "17",
-      "opponent_name": "New England Patriots",
-      "opponent_abbr": "NE",
-      "date": "2026-12-11T01:15Z",
-      "venue": "away",
-      "event_id": "401873109",
-      "source": "ESPN NFL scoreboard (unofficial)"
-    },
-    {
-      "sport": "NFL",
-      "team_id": "17",
-      "team_name": "New England Patriots",
-      "team_abbr": "NE",
-      "opponent_id": "16",
-      "opponent_name": "Minnesota Vikings",
-      "opponent_abbr": "MIN",
-      "date": "2026-12-11T01:15Z",
-      "venue": "home",
-      "event_id": "401873109",
-      "source": "ESPN NFL scoreboard (unofficial)"
-    },
     {
       "sport": "NCAAF",
       "team_id": "2426",
@@ -381,6 +329,19 @@
     },
     {
       "sport": "NFL",
+      "team_id": "26",
+      "team_name": "Seattle Seahawks",
+      "team_abbr": "SEA",
+      "opponent_id": "19",
+      "opponent_name": "New York Giants",
+      "opponent_abbr": "NYG",
+      "date": "2026-12-13T21:25Z",
+      "venue": "home",
+      "event_id": "401873121",
+      "source": "ESPN NFL scoreboard (unofficial)"
+    },
+    {
+      "sport": "NFL",
       "team_id": "2",
       "team_name": "Buffalo Bills",
       "team_abbr": "BUF",
@@ -679,6 +640,32 @@
       "source": "ESPN NFL scoreboard (unofficial)"
     },
     {
+      "sport": "NFL",
+      "team_id": "6",
+      "team_name": "Dallas Cowboys",
+      "team_abbr": "DAL",
+      "opponent_id": "14",
+      "opponent_name": "Los Angeles Rams",
+      "opponent_abbr": "LAR",
+      "date": "2026-12-20T21:25Z",
+      "venue": "away",
+      "event_id": "401873136",
+      "source": "ESPN NFL scoreboard (unofficial)"
+    },
+    {
+      "sport": "NFL",
+      "team_id": "16",
+      "team_name": "Minnesota Vikings",
+      "team_abbr": "MIN",
+      "opponent_id": "8",
+      "opponent_name": "Detroit Lions",
+      "opponent_abbr": "DET",
+      "date": "2026-12-21T01:20Z",
+      "venue": "home",
+      "event_id": "401873138",
+      "source": "ESPN NFL scoreboard (unofficial)"
+    },
+    {
       "sport": "NCAAF",
       "team_id": "2026",
       "team_name": "App State Mountaineers",
@@ -729,6 +716,19 @@
       "venue": "home",
       "event_id": "401874408",
       "source": "ESPN NCAAF scoreboard (unofficial)"
+    },
+    {
+      "sport": "NFL",
+      "team_id": "17",
+      "team_name": "New England Patriots",
+      "team_abbr": "NE",
+      "opponent_id": "12",
+      "opponent_name": "Kansas City Chiefs",
+      "opponent_abbr": "KC",
+      "date": "2026-12-22T01:15Z",
+      "venue": "away",
+      "event_id": "401873139",
+      "source": "ESPN NFL scoreboard (unofficial)"
     },
     {
       "sport": "NCAAF",
